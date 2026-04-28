@@ -1,0 +1,300 @@
+.app-shell {
+  padding: 32px 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 6px;
+  font-size: 32px;
+}
+
+.app-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--panel-shadow);
+}
+
+.panel h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--panel-border);
+  background: var(--input-bg);
+  color: var(--text);
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #11110f;
+  box-shadow: 0 12px 24px -16px var(--accent-shadow);
+}
+
+button.primary:hover {
+  transform: translateY(-1px);
+}
+
+button.ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--panel-border);
+}
+
+.rooms-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rooms-list {
+  display: grid;
+  gap: 10px;
+  max-height: 320px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.room-item {
+  border-radius: 14px;
+  border: 1px solid transparent;
+  padding: 12px 14px;
+  text-align: left;
+  background: var(--room-bg);
+  color: var(--text);
+  display: grid;
+  gap: 6px;
+}
+
+.room-item small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.room-item.active {
+  border-color: var(--accent);
+  background: var(--room-active);
+}
+
+.room-create {
+  display: grid;
+  gap: 10px;
+}
+
+.node-access-panel {
+  display: grid;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--panel-border);
+}
+
+.node-id {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--room-bg);
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.node-id strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.role-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.role-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.ai-task-panel {
+  display: grid;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--panel-border);
+}
+
+.ai-task-list {
+  display: grid;
+  gap: 10px;
+  max-height: 320px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.ai-task-card {
+  background: var(--room-bg);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.ai-task-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.ai-task-meta {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--muted);
+}
+
+.ai-task-meta-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ai-task-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ai-task-actions button {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.canvas-panel {
+  min-height: 640px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.empty-state {
+  padding: 48px;
+  text-align: center;
+}
+
+.empty-state p {
+  color: var(--muted);
+}
+
+.excalidraw-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.status-bar {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--panel-border);
+  background: var(--status-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.status-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.status-error {
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.board-wrapper {
+  flex: 1;
+  min-height: 480px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .app-shell {
+    padding: 24px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}

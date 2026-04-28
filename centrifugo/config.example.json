@@ -1,16 +1,16 @@
 {
   "client": {
     "token": {
-      "hmac_secret_key": "<hmac-secret-key>"
+      "hmac_secret_key": "1SFG94d0J2UzGzncLZ5zEOmAVEUZsp152Oen16BHtI0="
     },
     "allowed_origins": ["*"]
   },
   "http_api": {
-    "key": "<backends http api key>"
+    "key": "YfGjuHikFg3NRw69iLIQ0L+KUR2Rt9va4WSt1HVwAsk="
   },
   "admin": {
-    "password": "<password for admin>",
-    "secret": "<secret>",
+    "password": "kFcsdkX0tWriaH8PboLg3A==",
+    "secret": "cqaVrE57OsUaIvIy8LP1gIgi9tktaV6D3qIhQV+324Y=",
     "enabled": true
   },
   "channel": {

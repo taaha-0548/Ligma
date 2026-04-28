@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;600&display=swap");
+
+:root {
+  --bg: #f6f4ef;
+  --panel-bg: #ffffff;
+  --panel-border: #e1ddd6;
+  --panel-shadow: 0 18px 40px -30px rgba(24, 22, 18, 0.45);
+  --text: #161513;
+  --muted: #5b574f;
+  --accent: #f4b942;
+  --accent-shadow: rgba(244, 185, 66, 0.6);
+  --danger: #b63b2e;
+  --room-bg: #f4f0e8;
+  --room-active: #fff4dc;
+  --input-bg: #fbfaf7;
+  --status-bg: #fbf7ec;
+
+  --sans: "Space Grotesk", "Segoe UI", sans-serif;
+  --mono: "Spline Sans Mono", ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #fff8e1 0%, #f6f4ef 40%, #f0ebe1 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  color: var(--text);
+}
+
+code {
+  font-family: var(--mono);
+}
